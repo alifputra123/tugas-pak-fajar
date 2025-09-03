@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navbar Sederhana</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: url(estuary\ rhine-sieg_.jpeg);
+      background-repeat: no-repeat;
+      background-size: cover;
+    }
+
+    .navbar {
+      background: #101214;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .navbar .logo {
+      color: #fff;
+      font-size: 20px;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .navbar ul {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+    }
+
+    .navbar ul li {
+      margin-left: 20px;
+    }
+
+    .navbar ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-size: 16px;
+      transition: 0.3s;
+    }
+
+    .navbar ul li a:hover {
+      color: #1abc9c;
+    }
+
+    .content {
+        font-family: 'Times New Roman', Times, serif;
+        display: flex;
+        flex-direction: column;
+        margin: 50px;
+    }
+
+    .content h1 {
+        color: #fff;
+    }
+
+    .content h2 {
+        margin-left: 20px;
+        color: #fff;
+    }
+
+    .content p {
+        color: #fff;
+        font-size: 20px;
+        margin-bottom: 50px;
+        line-height: 1.5;
+        text-align: left;
+        padding: 0 50px 100px;
+        max-width: 500px;
+
+    }
+
+     .btn {
+      display: inline-block;
+      padding: 15px 40px;
+      border: 1px solid white;
+      border-radius: 100px;
+      color: white;
+      text-decoration: none;
+      transition: all 0.3s ease;
+      width: 100px;
+    }
+
+    .btn:hover {
+      background: white;
+      color: black;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <a href="#" class="logo">Lipss</a>
+    <ul>
+      <li><a href="#">Beranda</a></li>
+      <li><a href="#">Tentang</a></li>
+      <li><a href="#">Layanan</a></li>
+      <li><a href="#">Kontak</a></li>
+    </ul>
+  </nav>
+
+  <div class="content">
+  <h1>Haii!</h1>
+  <h2>Welcome To My Website</h2>
+  <p>
+    Crave new adventures, mystical experiences and relaxing beaches? You need to visit Bali. 
+    We make sure that you'll get an experience you'll never forget.
+  </p>
+  <a href="#" class="btn">OUR OFFERS</a>
+  </div>
+</body>
+</html>
